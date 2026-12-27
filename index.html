@@ -19,6 +19,18 @@ aside .myPassword{margin-top:auto;color:#075e94}.myPassword+.profile{margin-top:
 .loginModes{display:grid;grid-template-columns:1fr 1fr;padding:4px;border-radius:12px;background:#edf3f9;margin:22px 0 14px;gap:4px}.loginModes button{justify-content:center;border-radius:9px;padding:12px 3px;font-size:14px;color:#52647b}.loginModes [aria-pressed=true]{background:#075e94;color:white;box-shadow:0 2px 6px #00386520}.passField{position:relative;margin-top:7px}.passField input{padding-right:50px}.passField button{position:absolute;right:0;top:0;height:100%;width:44px;justify-content:center;color:#566a84}.entry input[readonly]{background:#f5f8fb;font-weight:600;color:#075e94}.switchOwner{display:block;margin-top:12px;color:#075e94;font-size:15px}.entry .made{margin-top:6px}.entry .foot{margin:10px 0}.entry .brand{width:205px}
 @media(max-width:440px){.entry{padding:10px}.entry article{padding:22px 16px}.loginModes button{gap:4px;font-size:13px}}
 .gate{text-align:center}.gate .intro{color:#586c83;font-size:14px;line-height:1.5}.gate .lock{display:flex;align-items:center;justify-content:center;gap:8px;background:#edf6fb;color:#075682;border-radius:10px;margin:24px 0 18px;padding:14px;font-size:14px;font-weight:600}.gate form{text-align:left;display:grid;gap:12px}.gate [role=status]{font-size:15px;line-height:1.5;color:#495d74}.gate [role=status]+button{margin-top:10px}.gate .made{padding-top:16px}.gate [id^=g_id],.gate iframe{margin:auto}.gate [hidden]{display:none}
+.entry{grid-template-columns:minmax(0,1fr);padding:clamp(12px,4vw,24px)}
+.entry article.gate{min-width:0;max-width:100%;padding:clamp(16px,5vw,28px);box-shadow:0 12px 40px #053b6a0c}
+.entry .gate>img,.entry .gate>.brand img{display:block;width:min(205px,75%);height:auto;max-height:88px;object-fit:contain;margin:0 auto 12px}
+.entry .gate h1{font-size:clamp(21px,5.8vw,25px);line-height:1.2;margin:0 0 18px}
+.entry .gate>p{font-size:14px;line-height:1.45;color:#53657c;margin:14px 0 18px;overflow-wrap:anywhere}
+.entry .gate form,.entry .gate label,.entry .gate input{min-width:0;width:100%}
+.entry .gate input{height:45px;font-size:16px}
+.entry .gate form button[type=button]{min-height:36px;color:#075481;justify-self:start}
+.entry .gate form button.blue{display:flex;align-items:center;justify-content:center;min-height:46px;width:100%;border-radius:9px;background:#075481;color:#fff;font-weight:700;font-size:16px}
+.entry .gate form button.blue:hover{background:#063f62}
+.entry .gate button:focus-visible{outline:3px solid #f39a44;outline-offset:2px}
+@media(max-height:650px){.entry{padding:8px}.entry article.gate{padding:14px 18px}.entry .gate>img{max-height:57px;margin-bottom:5px}.entry .gate h1{margin-bottom:10px}.entry .gate>p{margin:9px 0}.entry .gate form{gap:8px}}
 </style></head><body><div id="root"></div><script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
