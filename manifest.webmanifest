@@ -1,0 +1,16 @@
+{
+ "id":"./",
+ "name":"Unique Laser Work",
+ "short_name":"Unique Work",
+ "description":"Manage work orders, production and quality checks. Made by Jay.",
+ "start_url":"./",
+ "scope":"./",
+ "display":"standalone",
+ "background_color":"#f4f8fc",
+ "theme_color":"#07577c",
+ "icons":[
+  {"src":"./icon-192.png","type":"image/png","sizes":"192x192","purpose":"any"},
+  {"src":"./icon-512.png","type":"image/png","sizes":"512x512","purpose":"any"},
+  {"src":"./icon-512.png","type":"image/png","sizes":"512x512","purpose":"maskable"}
+ ]
+}
